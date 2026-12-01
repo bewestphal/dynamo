@@ -508,7 +508,7 @@ class DynamoRuntimeArgGroup(ArgGroup):
             env_var="DYN_OUTPUT_TOKEN_LIMIT",
             default=None,
             arg_type=int,
-            help="Worker-side output token ceiling, enforced by vLLM workers. "
+            help="Worker-side output token ceiling, enforced by vLLM and SGLang workers. "
             "Smaller client budgets are honored; larger budgets are clamped. "
             "Disabled by default.",
         )

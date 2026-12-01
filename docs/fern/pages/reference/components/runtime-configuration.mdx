@@ -391,7 +391,7 @@ For image edits, these limits apply alongside the
 </ParamField>
 
 <ParamField path="--max-output-tokens" type="integer" default="null">
-  Worker-side ceiling for text generation, currently enforced by vLLM workers. Set
+  Worker-side ceiling for text generation, currently enforced by vLLM and TensorRT-LLM workers. Set
   `--max-output-tokens 131072` on every aggregated/decode worker to bound each
   generated completion. The value must be positive. Smaller client budgets are
   honored; larger budgets are clamped after request translation. An omitted budget

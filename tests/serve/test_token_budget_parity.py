@@ -126,7 +126,7 @@ PARITY_SPECS = (
 )
 
 # Backends that enforce --max-output-tokens.
-OUTPUT_CEILING_FRAMEWORKS = {"vllm"}
+OUTPUT_CEILING_FRAMEWORKS = {"vllm", "trtllm"}
 OUTPUT_CEILING_SPECS = tuple(
     spec
     for spec in PARITY_SPECS
